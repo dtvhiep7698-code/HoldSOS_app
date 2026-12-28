@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "HoldSOS Test",
+    "slug": "holdsos",
+    "version": "0.0.1",
+    "orientation": "portrait",
+    "platforms": ["android"],
+    "backgroundColor": "#010204",
+    "android": {
+      "package": "com.holdsos.phase0",
+      "versionCode": 1,
+      "allowBackup": false,
+      "predictiveBackGestureEnabled": false,
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-status-bar",
+      ["expo-build-properties", { "android": { "minSdkVersion": 31 } }]
+    ]
+  }
+}
